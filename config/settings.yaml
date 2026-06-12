@@ -1,0 +1,36 @@
+provider: anthropic          # anthropic | openai | ollama
+model: claude-sonnet-4-6
+max_tokens: 4096
+temperature: 0.7
+timeout: 60
+
+frontogenesis:
+  gradient_threshold: 0.35   # activation delta above which a front forms
+  max_fronts: 8              # cap simultaneous reasoning fronts
+  min_front_energy: 0.15     # discard weak fronts below this energy
+  cyclogenesis_depth: 3      # max recursive reasoning loop depth
+  convergence_threshold: 0.9 # stop when coherence reaches this level
+
+monitoring:
+  enable_metrics: true
+  metrics_port: 9090
+  log_level: INFO
+  log_format: json           # json | console
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  workers: 4
+  enable_docs: true
+  cors_origins:
+    - "*"
+
+rate_limits:
+  requests_per_minute: 60
+  tokens_per_minute: 100000
+
+retry:
+  max_attempts: 3
+  min_wait: 1.0
+  max_wait: 30.0
+  exponential_base: 2.0
