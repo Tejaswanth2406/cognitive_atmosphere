@@ -1,3 +1,5 @@
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/c664c478-2309-44ae-a708-a9e585be1999" />
+
 # Cognitive Atmosphere — AI Integration Framework
 
 A production-grade Python framework inspired by **frontogenesis** in meteorology.
